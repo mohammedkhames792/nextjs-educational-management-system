@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import "react-day-picker/style.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface2: #f1f5f9;
+  --line: #e5e7eb;
+  --ink: #111827;
+  --muted: #6b7280;
+  --primary: #4f46e5;
+  --secondary: #6366f1;
+  --primary-soft: #eef2ff;
+  --success: #10b981;
+  --success-soft: #d1fae5;
+  --success-ink: #047857;
+  --warning: #f59e0b;
+  --warning-soft: #fef3c7;
+  --warning-ink: #b45309;
+  --danger: #ef4444;
+  --danger-soft: #fee2e2;
+  --danger-ink: #b91c1c;
+  --info: #0ea5e9;
+  --info-soft: #e0f2fe;
+  --info-ink: #0369a1;
+  --shadow: 0 1px 2px rgb(16 24 40 / 0.04), 0 1px 3px rgb(16 24 40 / 0.06);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0b1020;
+  --surface: #121a2e;
+  --surface2: #1b2540;
+  --line: #27324d;
+  --ink: #f3f4f6;
+  --muted: #9ca3af;
+  --primary: #818cf8;
+  --secondary: #6366f1;
+  --primary-soft: #1e2250;
+  --success-soft: rgb(16 185 129 / 0.16);
+  --success-ink: #34d399;
+  --warning-soft: rgb(245 158 11 / 0.16);
+  --warning-ink: #fbbf24;
+  --danger-soft: rgb(239 68 68 / 0.16);
+  --danger-ink: #f87171;
+  --info-soft: rgb(14 165 233 / 0.16);
+  --info-ink: #38bdf8;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-primary-soft: var(--primary-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-ink: var(--success-ink);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-ink: var(--danger-ink);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-ink: var(--info-ink);
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  border-color: var(--line);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--primary) 30%, transparent);
+}
+
+.scroll-thin::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 8px;
+}
+
+.rdp-root {
+  --rdp-accent-color: var(--primary);
+  --rdp-accent-background-color: var(--primary-soft);
+  --rdp-day-height: 38px;
+  --rdp-day-width: 38px;
+  color: var(--ink);
+  font-size: 0.875rem;
+}
+.rdp-dropdown {
+  background: var(--surface);
+  color: var(--ink);
+}
+.rdp-chevron {
+  fill: var(--muted);
+}
+.rdp-selected .rdp-day_button {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
