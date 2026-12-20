@@ -25,6 +25,9 @@ All data lives in the browser (`localStorage`), so the project runs with **no ba
 > ⚠️ **Note:** Authentication and role permissions are simulated on the client for demonstration purposes. Do not use this approach for real user data.
 
 ---
+## Live demo
+
+[Open the live demo](https://nextjs-educational-management-syste.vercel.app/)
 
 ## 📸 Screenshots
 
